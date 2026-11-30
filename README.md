@@ -90,37 +90,44 @@
 │   ├── Day-02.md
 │   ├── Day-03.md
 │   ├── Day-04.md
-│   └── Day-05.md
+│   ├── Day-05.md
+│   └── Result.md
 ├── WEEK-02/
 │   ├── Day-06.md
 │   ├── Day-07.md
 │   ├── Day-08.md
 │   ├── Day-09.md
-│   └── Day-10.md
+│   ├── Day-10.md
+│   └── Result.md
 ├── WEEK-03/
 │   ├── Day-11.md
 │   ├── Day-12.md
 │   ├── Day-13.md
 │   ├── Day-14.md
-│   └── Day-15.md
+│   ├── Day-15.md
+│   └── Result.md
 ├── WEEK-04/
 │   ├── Day-16.md
 │   ├── Day-17.md
 │   ├── Day-18.md
 │   ├── Day-19.md
-│   └── Day-20.md
+│   ├── Day-20.md
+│   └── Result.md
 ├── WEEK-05/
 │   ├── Day-21.md
 │   ├── Day-22.md
 │   ├── Day-23.md
 │   ├── Day-24.md
-│   └── Day-25.md
+│   ├── Day-25.md
+│   └── Result.md
 └── WEEK-06/
     ├── Day-26.md
     ├── Day-27.md
     ├── Day-28.md
     ├── Day-29.md
-    └── Day-30.md
+    ├── Day-30.md
+    └── Result.md
 
-6 directories, 31 files
+6 directories, 37 files
+```
 
